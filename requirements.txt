@@ -1,0 +1,18 @@
+# ── Procesamiento de imágenes ─────────────────────────────────────────────────
+Pillow>=10.0.0          # carga y estandarización de imágenes (preprocess.py)
+opencv-python>=4.8.0    # extracción geométrica y dibujo de contornos (extractor.py, bot.py)
+scikit-image>=0.21.0    # operaciones adicionales de visión por computador
+
+# ── Imágenes médicas 3D ───────────────────────────────────────────────────────
+nibabel>=5.0.0          # lectura de archivos NIfTI (.nii.gz) (read_mri.py, femur_*.py)
+SimpleITK>=2.3.0        # operaciones sobre volúmenes 3D
+
+# ── Manejo de datos ───────────────────────────────────────────────────────────
+pandas>=2.0.0           # lectura y escritura de CSV (anonymize.py, classify.py)
+numpy>=1.24.0           # operaciones matriciales sobre imágenes
+
+# ── Machine Learning / Geometría ──────────────────────────────────────────────
+scikit-learn>=1.3.0     # PCA para detección del eje del fémur (femur_axis.py)
+
+# ── Utilidades ────────────────────────────────────────────────────────────────
+pytest>=7.0.0           # pruebas unitarias
